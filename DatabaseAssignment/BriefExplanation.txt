@@ -1,0 +1,7 @@
+To complete the following submission guideline:
+Provide a brief explanation of the model definition, database migration process, and CRUD operations.
+
+The model definition for 'Product' includes all the necessary properties that a user would want to know about a given product that we add to the database.
+When we add a product to the database, we provide specific properties following the data types given in the model definition.
+The database migration process includes creating the migration, choosing which saved instance you want to migrate, then finally committing the migration.
+CRUD operations are simple ways to view and manipulate data in the database. 
